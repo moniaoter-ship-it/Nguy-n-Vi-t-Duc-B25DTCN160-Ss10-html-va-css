@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0e9e9;
+    color: #1a1818;
+}
+
+header {
+    background: #161515;
+    color: rgb(227, 224, 224);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav a {
+    color: rgb(217, 215, 215);
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    background-image: url("https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=1200");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(235, 233, 233);
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background: #c29b47;
+    color: rgb(12, 12, 12);
+    margin-top: 10px;
+}
+
+.featured {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.featured h2 {
+    margin-bottom: 30px;
+    font-size: 26px;
+}
+
+.food-list {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.food-item {
+    width: 220px;
+    background: rgb(212, 204, 204);
+    border-radius: 10px;
+    position: relative;
+}
+
+.food-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.food-item:hover img {
+    transform: scale(1.1);
+}
+
+.food-info {
+    padding: 15px;
+}
+
+.food-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.food-info p {
+    font-size: 14px;
+    color: #c9a24d;
+}
+
+.food-overlay {
+    position: absolute;
+    background: rgba(11, 11, 11, 0.6);
+    color: rgb(236, 230, 230);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.about {
+    padding: 50px 40px;
+    background: rgb(218, 218, 218);
+    text-align: center;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    color: #6c6b6b;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
