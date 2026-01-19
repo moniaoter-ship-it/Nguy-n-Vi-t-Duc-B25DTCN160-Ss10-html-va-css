@@ -17,7 +17,7 @@
 }
 
 .food {
-    background: #fff;
+    background: #d2d0d0;
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
     text-align: center;
 }
@@ -41,7 +41,7 @@
 }
 
 .price {
-    color: #e35141;
+    color: #cc4a3b;
     font-weight: bold;
     margin-bottom: 10px;
 }

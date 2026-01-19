@@ -5,132 +5,142 @@
 }
 
 body {
-    background: #f0e9e9;
-    color: #1a1818;
+    background-color: #121212;
+    color: #ffffff;
+    line-height: 1.6;
 }
 
-header {
-    background: #161515;
-    color: rgb(227, 224, 224);
-    padding: 20px 40px;
+.header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 20px 10%;
+    background: #000;
 }
 
-header h1 {
-    font-size: 22px;
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #C5A059;
+    letter-spacing: 2px;
 }
 
 nav a {
-    color: rgb(217, 215, 215);
-    margin-left: 20px;
+    color: #eee;
     text-decoration: none;
-    font-size: 14px;
+    margin-left: 30px;
+    font-size: 0.9rem;
+    transition: color 0.3s;
 }
 
-.hero {
-    background-image: url("https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=1200");
-    background-size: cover;
-    background-position: center;
-    height: 300px;
+nav a:hover {
+    color: #C5A059;
+}
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section:first-of-type {
+    height: 80vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: rgb(235, 233, 233);
-    text-align: center;
+    background: linear-gradient(rgba(16, 16, 16, 0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2000');
+    background-size: cover;
+    background-position: center;
 }
 
-.hero h2 {
-    font-size: 36px;
-    margin-bottom: 10px;
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    max-width: 800px;
 }
 
-.hero button {
-    padding: 10px 20px;
+button {
+    margin-top: 30px;
+    padding: 15px 40px;
+    background: #C5A059;
     border: none;
-    background: #c29b47;
-    color: rgb(12, 12, 12);
-    margin-top: 10px;
+    color: #000;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: 0.3s;
 }
 
-.featured {
-    padding: 60px 40px;
-    text-align: center;
+button:hover {
+    transform: scale(1.05);
+    background: #e2ba6d;
 }
 
-.featured h2 {
-    margin-bottom: 30px;
-    font-size: 26px;
+.content {
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+h2 {
+    margin-bottom: 50px;
+    font-size: 2rem;
+    display: inline-block;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 50%;
+    height: 3px;
+    background: #C5A059;
+    margin: 10px auto 0;
 }
 
 .food-list {
     display: flex;
-    justify-content: center;
-    gap: 25px;
     flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+
 }
 
 .food-item {
-    width: 220px;
-    background: rgb(212, 204, 204);
-    border-radius: 10px;
-    position: relative;
+    flex: 1 1 280px;
+    max-width: 20%;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    flex-direction: column;
 }
 
 .food-item img {
     width: 100%;
-    height: 160px;
+    height: 250px;
     object-fit: cover;
-    transition: transform 0.3s;
-}
-
-.food-item:hover img {
-    transform: scale(1.1);
+    display: block;
 }
 
 .food-info {
-    padding: 15px;
+    padding: 25px;
+    text-align: left;
 }
 
 .food-info h3 {
-    font-size: 16px;
-    margin-bottom: 5px;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
 }
 
-.food-info p {
-    font-size: 14px;
-    color: #c9a24d;
+.food-info span {
+    color: #C5A059;
+    font-weight: 700;
 }
 
-.food-overlay {
-    position: absolute;
-    background: rgba(11, 11, 11, 0.6);
-    color: rgb(236, 230, 230);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    transition: 0.3s;
-}
-
-.about {
-    padding: 50px 40px;
-    background: rgb(218, 218, 218);
+.footer {
+    padding: 40px;
     text-align: center;
-}
-
-.about p {
-    max-width: 600px;
-    margin: auto;
-    color: #6c6b6b;
-}
-
-footer {
-    background: #111;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    font-size: 14px;
+    background: #080707;
+    color: #626262;
+    font-size: 0.9rem;
+    border-top: 1px solid #161616;
 }
